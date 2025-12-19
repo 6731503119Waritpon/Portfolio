@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# NestJS
+backend/dist/
+
+# env
+.env
+.env.local
+backend/.env*
+frontend/.env*
